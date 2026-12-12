@@ -9,8 +9,6 @@ This document tracks the status of every application and game ported under the *
 - 🔴 **Broken** — does not currently run
 - 🔵 **Native** — recompiled or rewritten for Linux
 
----
-
 ## Games
 
 | App | Status | Method | Repo Link |
