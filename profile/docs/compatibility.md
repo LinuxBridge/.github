@@ -25,7 +25,6 @@ This document tracks the status of every application and game ported under the *
 
 - See the [freebel-launcher issue tracker](https://github.com/LinuxBridge/freebel-launcher/issues) for the latest known issues.
 - *No known issues*
----
 
 ## Applications
 
