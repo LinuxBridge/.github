@@ -1,9 +1,11 @@
+<img width="701" height="653" alt="linuxbrige" src="https://github.com/user-attachments/assets/655a85a9-dc7f-42ce-974a-6c9cb27c15a7" />
+
 # LinuxBridge Project
 
 > Porting Windows apps to Linux
 
 **LinuxBridge** is an open-source project to port and run Windows games and applications on Linux. The goal is simple: **if it runs on Windows, it should run on Linux.**
-
+[LinuxBridge Website](https://linuxbridge.rf.gd)
 ---
 
 ## How It Works
@@ -17,6 +19,7 @@ LinuxBridge uses a layered approach depending on the app:
 | **Native ports** | When source is available | Recompiling for Linux |
 | **Wrappers** | Legacy or stubborn apps | Custom launch scripts |
 | **Waydroid** | Android builds of apps | Running android build |
+| **Xodus** | Windows GDK Games | Downloading and Decrypting with Xodus|
 
 ---
 
