@@ -1,4 +1,4 @@
-<img width="400" height="300" alt="linuxbrige" src="https://github.com/user-attachments/assets/655a85a9-dc7f-42ce-974a-6c9cb27c15a7" />
+<img width="250" height="240" alt="linuxbrige" src="https://github.com/user-attachments/assets/655a85a9-dc7f-42ce-974a-6c9cb27c15a7" />
 
 # LinuxBridge Project
 
